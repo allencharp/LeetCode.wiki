@@ -1,6 +1,6 @@
 About catalan number, [here](https://en.wikipedia.org/wiki/Catalan_number) is the explanation.
 
-![](http://i.stack.imgur.com/tEjeU.png)
+![](https://upload.wikimedia.org/math/f/5/2/f526579b240d6912f8e5ac2068448d98.png)
 
 The array of the number is: 1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 58786, 
 
