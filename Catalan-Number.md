@@ -1,5 +1,9 @@
 About catalan number, [here](https://en.wikipedia.org/wiki/Catalan_number) is the explanation.
 
+![](http://i.stack.imgur.com/tEjeU.png)
+
+The array of the number is: 1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 58786, 
+
 For the python code it will be as:
 
 ```python
