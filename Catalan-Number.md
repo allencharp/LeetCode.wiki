@@ -7,9 +7,9 @@ The array of the number is: 1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 587
 For the python code it will be as:
 
 ```python
-def catalan_number(n):
-    nm = dm = 1
-    for k in range(2, n+1):
-      nm, dm = ( nm*(n+k), dm*k )
-    return nm/dm
+def catnumber(n):
+  ans = 1.0
+  for k in range(2,n+1):
+     ans = ans *(n+k)/k
+  return ans
 ```
