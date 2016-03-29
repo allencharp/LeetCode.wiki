@@ -1,4 +1,4 @@
-Welcome to the LeetCode wiki!
+Welcome to my LeetCode wiki!
 
 I just want to share some algorithm when I doing the leetcode.com exercise
 
