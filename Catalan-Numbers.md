@@ -16,6 +16,9 @@ def catnumber(n):
 
 There are many counting problems in combinatorics whose solution is given by catalan numbers.
 
-[UniqueBinarySearchTrees](https://github.com/allencharp/LeetCode/blob/master/UniqueBinarySearchTrees.py)
+Image, the possibility of push or pop an array of number into a stack. Or, add the parentheses to get the possible results
+
+[UniqueBinarySearchTrees]
+(https://github.com/allencharp/LeetCode/blob/master/UniqueBinarySearchTrees.py)
 
 [DifferentWaystoAddParentheses](https://github.com/allencharp/LeetCode/blob/master/DifferentWaystoAddParentheses.py)
