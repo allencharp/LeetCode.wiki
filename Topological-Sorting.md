@@ -14,7 +14,8 @@ graph_tasks = { "task A" : ["task C", "task D"],
                 "task E" : ["task F"],
                 "task F" : [] }
 ```
-That means we need to finish task A, then we could start to do task C and task D
+the dictionary means we need to finish task A, then we could start to do task C and task D.
+
 Here we need to topology to handle the problem !
 
 ### Kahn’s algorithm
