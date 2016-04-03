@@ -19,7 +19,9 @@ the dictionary means we need to finish task A, then we could start to do task C 
 Here we need to use topology to handle the problem !
 
 ### Kahn’s algorithm
-Kahn's way is simple, get the items without incoming ones (such as task C and task F), put them at the rear of the list and them remove from parent items (such as task A and task E)
+Kahn's way is simple, get the items without incoming ones (such as task C and task F), put them at the rear of the list and them remove from parent items (such as task A and task E). Then recursively repeat the above operation.
 
 
 ### Modified DFS algorithm
+Use Depth-first Search algorithm to get the topological order. 
+DFS running time is O(N+E), google[handshaking lemma](https://en.wikipedia.org/wiki/Handshaking_lemma) for more information
