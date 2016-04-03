@@ -16,7 +16,7 @@ graph_tasks = { "task A" : ["task C", "task D"],
 ```
 the dictionary means we need to finish task A, then we could start to do task C and task D.
 
-Here we need to topology to handle the problem !
+Here we need to use topology to handle the problem !
 
 ### Kahn’s algorithm
 Kahn's way is simple, get the items without incoming ones (such as task C and task F), put them at the rear of the list and them remove from parent items (such as task A and task E)
