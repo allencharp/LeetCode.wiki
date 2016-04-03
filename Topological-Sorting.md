@@ -1,4 +1,4 @@
-# Kahn's algorithm
+### Kahn's algorithm
 
 
-# Depth-first search
+### Depth-first search
