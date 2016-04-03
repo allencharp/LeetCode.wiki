@@ -24,4 +24,5 @@ Kahn's way is simple, get the items without incoming ones (such as task C and ta
 
 ### Modified DFS algorithm
 Use Depth-first Search algorithm to get the topological order. 
-DFS running time is O(N+E), google [handshaking lemma](https://en.wikipedia.org/wiki/Handshaking_lemma) for more information
+
+The running time of above algothrim takes O(N+E), google [handshaking lemma](https://en.wikipedia.org/wiki/Handshaking_lemma) for more information
