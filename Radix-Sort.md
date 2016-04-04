@@ -1,3 +1,5 @@
+### Least significant digit radix sorts
+
 An example
 
 Original, unsorted list:
@@ -17,3 +19,5 @@ Notice that 802 again comes before 2 as 802 comes before 2 in the previous list.
 Sorting by most significant digit (100s place) gives:
 
 2, 24, 45, 66, 75, 90, 170, 802
+
+### Most significant digit radix sorts
